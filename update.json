@@ -1,5 +1,11 @@
 [
   {
+    "title": "CMF Buds Neo",
+    "version": "1.0.1.69",
+    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_light_CMF_Buds_Neo_1.0.1.69.png",
+    "date": "2026-11-30"
+  },
+  {
     "title": "Nothing X",
     "version": "3.10.5",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/ps_update_light_Nothing_X_3.10.5.png",
@@ -119,12 +125,6 @@
     "title": "CMF Buds Neo",
     "version": "1.0.1.65",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_light_CMF_Buds_Neo_1.0.1.65.png",
-    "date": "2026-10-31"
-  },
-  {
-    "title": "Nothing Headphone (1) Pro",
-    "version": "1.0.1.58",
-    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_light_Nothing_Headphone__1__Pro_1.0.1.58.png",
     "date": "2026-10-31"
   }
 ]
