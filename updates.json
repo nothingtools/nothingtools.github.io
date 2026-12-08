@@ -1,5 +1,11 @@
 [
   {
+    "title": "Nothing Phone (2a)",
+    "version": "Nothing OS C5.0-261203-1127",
+    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Phone__2a__Nothing_OS_C5.0-261203-1127.png",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Nothing Phone (2a) Plus",
     "version": "Nothing OS C5.0-261203-1421",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Phone__2a__Plus_Nothing_OS_C5.0-261203-1421.png",
@@ -119,12 +125,5 @@
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/ps_update_dark_Nothing_X_3.10.2.png",
     "date": "2026-11-02",
     "url": "https://play.google.com/store/apps/details?id=com.nothing.smartcenter"
-  },
-  {
-    "title": "Essential Space",
-    "version": "2.2.2",
-    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/ps_update_dark_Essential_Space_2.2.2.png",
-    "date": "2026-11-02",
-    "url": "https://play.google.com/store/apps/details?id=com.nothing.ntessentialspace"
   }
 ]
