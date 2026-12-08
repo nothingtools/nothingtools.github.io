@@ -1,5 +1,11 @@
 [
   {
+    "title": "Nothing Phone (2a) Plus",
+    "version": "Nothing OS C5.0-261203-1421",
+    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_light_Nothing_Phone__2a__Plus_Nothing_OS_C5.0-261203-1421.png",
+    "date": "2026-12-08"
+  },
+  {
     "title": "CMF Buds Neo",
     "version": "1.0.1.69",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_light_CMF_Buds_Neo_1.0.1.69.png",
@@ -120,11 +126,5 @@
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/ps_update_light_Essential_Space_2.2.2.png",
     "date": "2026-11-02",
     "url": "https://play.google.com/store/apps/details?id=com.nothing.ntessentialspace"
-  },
-  {
-    "title": "CMF Buds Neo",
-    "version": "1.0.1.65",
-    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_light_CMF_Buds_Neo_1.0.1.65.png",
-    "date": "2026-10-31"
   }
 ]
