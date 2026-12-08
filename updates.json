@@ -1,5 +1,11 @@
 [
   {
+    "title": "Nothing Headphone (1) Pro",
+    "version": "1.0.1.63",
+    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Headphone__1__Pro_1.0.1.63.png",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Nothing Phone (2a)",
     "version": "Nothing OS C5.0-261203-1127",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Phone__2a__Nothing_OS_C5.0-261203-1127.png",
@@ -118,12 +124,5 @@
     "version": "1.0.1.83",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_CMF_Clip_Pro_1.0.1.83.png",
     "date": "2026-11-02"
-  },
-  {
-    "title": "Nothing X",
-    "version": "3.10.2",
-    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/ps_update_dark_Nothing_X_3.10.2.png",
-    "date": "2026-11-02",
-    "url": "https://play.google.com/store/apps/details?id=com.nothing.smartcenter"
   }
 ]
