@@ -1,5 +1,11 @@
 [
   {
+    "title": "Nothing Phone (3a) Series",
+    "version": "Nothing OS C5.0-261224-1052",
+    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Phone__3a__Series_Nothing_OS_C5.0-261224-1052.png",
+    "date": "2026-12-28"
+  },
+  {
     "title": "Nothing Ear (note)",
     "version": "1.0.2.85",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Ear__note__1.0.2.85.png",
@@ -120,12 +126,6 @@
     "title": "Nothing Headphone (1) Pro",
     "version": "1.0.1.63",
     "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Headphone__1__Pro_1.0.1.63.png",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "Nothing Phone (2a)",
-    "version": "Nothing OS C5.0-261203-1127",
-    "image": "https://raw.githubusercontent.com/nothingtools/nothingtools.github.io/main/Firmware/2026/update_dark_Nothing_Phone__2a__Nothing_OS_C5.0-261203-1127.png",
     "date": "2026-12-08"
   }
 ]
